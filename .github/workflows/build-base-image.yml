@@ -54,9 +54,6 @@ jobs:
           labels: ${{ steps.meta.outputs.labels }}
           build-args: |
             PYTHON_VERSION=${{ matrix.python-version }}
-            INVOKER_ID=${{ secrets.INVOKER_ID }}
-            INVOKER_KEY=${{ secrets.INVOKER_KEY }}
-            INVOKER_REGION=${{ secrets.INVOKER_REGION }}
   
     # name: Build and Push to DockerHub Registry
     # runs-on: ubuntu-latest
@@ -76,7 +73,3 @@ jobs:
     #     with:
     #       push: true
     #       tags: ${{ secrets.DOCKER_USERNAME }}/python-base-eval-layer
-    #       build-args: |
-    #         INVOKER_ID=${{ secrets.INVOKER_ID }}
-    #         INVOKER_KEY=${{ secrets.INVOKER_KEY }}
-    #         INVOKER_REGION=${{ secrets.INVOKER_REGION }}
